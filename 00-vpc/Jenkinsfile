@@ -2,13 +2,13 @@ pipeline {
     agent {
         label 'AGENT-1'
     }
-    environment {
+    // environment {
 
-    }
-    options {
+    // }
+    // options {
 
 
-    }
+    // }
     stages {
         stage('init') {
             steps {
